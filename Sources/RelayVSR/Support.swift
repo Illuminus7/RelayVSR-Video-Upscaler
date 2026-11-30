@@ -7,6 +7,17 @@ struct AppError: LocalizedError {
     var errorDescription: String? { message }
 }
 
+extension URL {
+    /// The path for display, with the user's home folder shown as "~" (e.g. ~/ComfyUI/models).
+    var displayPath: String {
+        let home = FileManager.default.homeDirectoryForCurrentUser.standardizedFileURL.path
+        let path = standardizedFileURL.path
+        if path == home { return "~" }
+        if path.hasPrefix(home + "/") { return "~" + path.dropFirst(home.count) }
+        return path
+    }
+}
+
 /// Where the app keeps its own working files, under ~/Library/Application Support/RelayVSR.
 /// Files here exist only while a job runs. No log files are created.
 enum AppPaths {

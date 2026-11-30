@@ -99,7 +99,7 @@ struct ContentView: View {
             // Fixed height, so the box stays the same size whether or not the download button shows.
             HStack(alignment: .center) {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(model.modelsFolder?.path ?? "No folder chosen")
+                    Text(model.modelsFolder?.displayPath ?? "No folder chosen")
                         .font(.callout)
                         .lineLimit(1)
                         .truncationMode(.head)
