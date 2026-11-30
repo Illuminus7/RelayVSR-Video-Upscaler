@@ -12,12 +12,12 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-# Sources, pinned to the commits the app was tested with. ComfyUI's RelayVSR nodes are on its
-# main branch (not yet in a release); int8-Fast 1.2.0.
+# Sources, pinned to the commits the app was tested with: ComfyUI's master branch as of
+# 29 Nov 2026 (its RelayVSR nodes are in releases since v0.45.0); int8-Fast 1.4.0.
 COMFY_REPO="https://github.com/comfyanonymous/ComfyUI.git"
-COMFY_COMMIT="c76e64fe5f9108af6946ac3a39ff4280142d6dcd"
+COMFY_COMMIT="77a66bf383752e8de414fded865bbe72d27e7e7f"
 INT8_REPO="https://github.com/Illuminus7/ComfyUI-AppleSilicon-int8-Fast.git"
-INT8_COMMIT="d79490cf566af1c29e8bfab41ef9f0359dc6b5d2"
+INT8_COMMIT="4e0bb13b7d7ebb7f1564c3e316e77f9a6ed5fe2b"
 
 # PyTorch for Apple Silicon, pinned to the versions the engine was tested with. int8-Fast's Metal
 # kernels need PyTorch 2.13 or later; 2.14.1 is the newest with a matching torchvision.

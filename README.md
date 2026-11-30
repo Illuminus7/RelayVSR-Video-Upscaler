@@ -45,10 +45,10 @@ it; delete that folder to stage it again. The engine is:
 
 - a standalone Python 3.13 (fetched by `uv`), with PyTorch 2.14.1 and ComfyUI's
   requirements;
-- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) at a pinned commit of its main
-  branch (the RelayVSR nodes are not in a ComfyUI release yet);
+- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) at a pinned commit of its master
+  branch (29 Nov 2026; the RelayVSR nodes are in releases since 0.45.0);
 - the [ComfyUI-AppleSilicon-int8-Fast](https://github.com/Illuminus7/ComfyUI-AppleSilicon-int8-Fast)
-  node at a pinned commit (release 1.2.0);
+  node at a pinned commit (release 1.4.0);
 - the app's own small add-ons in `EngineAddons/`, copied in when the app is built. Today
   that is one: it labels the upscaled video as BT.709, like the original, instead of
   ComfyUI's sRGB label, which Apple's players show noticeably darker.
